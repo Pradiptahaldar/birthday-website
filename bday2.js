@@ -11,10 +11,11 @@
 const CONFIG = {
 
   // Dayy of the month being celebrated (1–31)
-  day: 5,
+  day: 15,
+  age: 19,
 
   // The birthday person's name, shown on the memory wall and letter
-  name: "SHIVANI",
+  name: "SNEHA",
 
   // The letter message. Use \n for line breaks.
   message:
@@ -36,17 +37,16 @@ Happy Birthday ♡`,
     { src:"", caption:"good days" },
     { src:"", caption:"always" },
     { src:"", caption:"laughter" },
-    { src:"", caption:"forever" },
-    { src:"", caption:"us" }
+    { src:"photo/photo8.jpeg", caption:"forever" },
+    { src:"photo/photo9.jpeg", caption:"us" }
   ],
 
   // Little floating words shown on the final surprise screen
   surpriseWords:[
-    "i love your laugh",
-    "you make me happy",
-    "you are so beautiful",
-    "you mean everything",
-    "so glad you exist",
+    "i love your eyes & laugh",
+    "you make my day happy",
+    "you are soooo pretty",
+    "fix your sleep schedule btw",
     "forever cheering for you"
   ]
 
@@ -119,10 +119,11 @@ function getSuffix(day){
 function renderConfig(){
 
   const day = Math.min(31,Math.max(1,Number(CONFIG.day) || 1));
+  const age = Math.max(1,Number(CONFIG.age) || 1);
 
   dateNumber.textContent = day;
   dateSuffix.textContent = getSuffix(day);
-  dayEcho.textContent = day;
+  dayEcho.textContent = age;
 
   const name = (CONFIG.name || "").trim() || "Sweety";
 
