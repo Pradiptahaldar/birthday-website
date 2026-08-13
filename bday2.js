@@ -25,18 +25,18 @@ I hope there are countless little moments that make you smile, people who make y
 
 And more than anything, I hope you never forget how special you are.
 
-Happy Birthday ♡`,
+Subho Birthday ♡`,
 
   // Nine memory-wall photos. Leave src empty ("") for a soft
   // placeholder card, or point it at an image URL / base64 string.
   photos:[
-    { src:"", caption:"first memory" },
-    { src:"", caption:"that day" },
-    { src:"", caption:"favourite" },
-    { src:"", caption:"together" },
-    { src:"", caption:"good days" },
-    { src:"", caption:"always" },
-    { src:"", caption:"laughter" },
+    { src:"photo/photo1.jpeg", caption:"caption nei" },
+    { src:"photo/photo2.jpeg", caption:"favourite" },
+    { src:"photo/photo3.jpeg", caption:"beautiful" },
+    { src:"photo/photo4.jpeg", caption:"nice pose" },
+    { src:"photo/photo5.jpeg", caption:"prettiest" },
+    { src:"photo/photo6.jpeg", caption:"bose por" },
+    { src:"photo/photo7.jpeg", caption:"sweet" },
     { src:"photo/photo8.jpeg", caption:"forever" },
     { src:"photo/photo9.jpeg", caption:"us" }
   ],
