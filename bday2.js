@@ -37,7 +37,7 @@ Subho Birthday ♡`,
     { src:"photo/photo5.jpeg", caption:"prettiest" },
     { src:"photo/photo6.jpeg", caption:"bose por" },
     { src:"photo/photo7.jpeg", caption:"sweet" },
-    { src:"photo/photo8.jpeg", caption:"forever" },
+    { src:"photo/photo8.jpeg", caption:"chotuuu" },
     { src:"photo/photo9.jpeg", caption:"us" }
   ],
 
